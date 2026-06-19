@@ -1,0 +1,8 @@
+# Compiled executable binaries
+cuda/relu_bench
+cuda/swish_bench
+
+# Build artifacts
+*.o
+*.out
+*.exe
